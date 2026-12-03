@@ -1,31 +1,27 @@
-### 설계부터 배포까지 직접 구현하는 풀스택 개발자 **Snoer**입니다.
+### 비즈니스 목표를 가장 효율적인 방법으로 구현하는 개발자 **Snoer**입니다.
 
 <br/>
 
-**Language / Framework**
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,styledcomponents" /><br/>
+<img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" />
 
-**Styling**
+**Backend**
 
-<img src="https://skillicons.dev/icons?i=html,css" />
-
-**Backend / ORM**
-
-<img src="https://skillicons.dev/icons?i=nodejs,prisma" />
+<img src="https://skillicons.dev/icons?i=nodejs,prisma" /><br/>
+<img src="https://img.shields.io/badge/Classic_ASP-512BD4?style=for-the-badge" />
 
 **Database**
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-<img src="https://img.shields.io/badge/MS_SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" height="48" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" /><br/>
+<img src="https://img.shields.io/badge/MS_SQL-CC2927?style=for-the-badge" />
 
 **DevOps / Infra**
 
-<img src="https://skillicons.dev/icons?i=nginx,gcp,linux,bash" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+<img src="https://skillicons.dev/icons?i=nginx,ubuntu,gcp" /><br/>
+<img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white" />
 
 <br/>
 
